@@ -1,12 +1,17 @@
-#### If you prefer video tutorials than [watch this video](https://www.youtube.com/watch?v=nwRRw7EDgC0) (I recommend this to people with next to no knowledge of Github or computers)
+ > If you prefer video tutorials than [watch this video](https://www.youtube.com/watch?v=nwRRw7EDgC0) (I recommend this to people with next to no knowledge of Github or computers)
 
 ## Step one: Set-up
-Download [engine-sim 0.1.3a](https://github.com/ange-yaghi/engine-sim/releases/latest/download/build_1_3a.zip)
+* Download [engine-sim 0.1.3a (up-to-date with tutorial)](https://github.com/ange-yaghi/engine-sim/releases/latest/download/build_1_3a.zip)
 
-If you want the latest release possible [click here](https://github.com/ange-yaghi/engine-sim/releases).
+If you want the latest release [click here](https://github.com/ange-yaghi/engine-sim/releases), 
 
-Join the [discord server](https://discord.gg/WWyurwPrep).
+* Join the [discord server](https://discord.gg/WWyurwPrep).
 
+> Optional: [Visual Studio Code (Mainly for devs)](https://code.visualstudio.com/download) 
+
+> warning: using newer engine-sim releases / versions may result in this tutorial / wiki page _being outdated_
+
+# Step 1.1: Get the software ready
 Un-zip the "build_1_3a.zip" file to a known location on your computer like the downloads folder or your desktop.
 
 ## Step two: Downloading an engine
@@ -17,7 +22,7 @@ For example I'll be using "Audi 2.2 liter inline 5 turbo" by Jckf.
 
 Engine files look like this: `engine.mr`
 
-Once you have downloaded the file its best to find the node name, though most of the time people name the node name after the file name. To find the the node name you first open the file in the text editor or with Visual Studio Code (not recommanded for casual people), then scroll down until you see something similar to this:
+Once you have downloaded the file its best to find the node name, though most of the time people name the node name after the file name. To find the the node name you first open the file in the text editor or with Visual Studio Code, then scroll down until you see something similar to this:
 ![image](https://user-images.githubusercontent.com/76754631/184154777-07d99927-37e1-491d-965c-e29fe6ae2f83.png)
 
 The text after `public node` is the node name, keep this in mind because we will use this later on.
@@ -39,7 +44,7 @@ Open the file `engines.mr` in your text editor or Visual Studio Code and you'll 
 In a new line add `public import "engine.mr"` but change 'engine' to the file name of your engine, for example the engine I'm importing is "Audi 2.2 liter inline 5 turbo", but the file name is "vems.mr" so I'd replace "engine.mr" to "vems.mr". So now your engines.mr file should look similar to mine
 ![image](https://user-images.githubusercontent.com/76754631/184160517-af84cb61-dd43-478d-acc4-dce496f43d10.png)
 
-### Almost done! Just one more step to-go.
+### Step 4: Almost done! Just one more step to-go.
 
 Remember the `node name` of you engine? If you don't remember go back and check, but if you do your going to use that now. From file explorer go back to the assets folder and scroll down until you see `test.mr` or click on a random file (don't open the random file) and on your keyboard press T until it selects `test.mr`, then open `test.mr`, if you see 
 
