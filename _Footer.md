@@ -1,4 +1,4 @@
-# Credits: Ange for creating engine-sim and allowing us to use it
+### Credits: Ange for creating engine-sim and making it open-source here on github.
 
 [ange's discord (includes engine-sim)](https://discord.gg/WWyurwPrep)
 
