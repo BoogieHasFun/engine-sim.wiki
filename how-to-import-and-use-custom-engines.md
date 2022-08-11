@@ -41,7 +41,7 @@ Open the file `engines.mr` in your text editor or Visual Studio Code and you'll 
 ![image](https://user-images.githubusercontent.com/76754631/184159076-53bd7aba-db8b-4773-a0db-a2028e1897c3.png)
 ![image](https://user-images.githubusercontent.com/76754631/184159177-dda60728-72af-461c-ae8c-4ee460bcdb98.png)
 
-In a new line add `public import "engine.mr"` but change 'engine' to the file name of your engine, for example the engine I'm importing is "Audi 2.2 liter inline 5 turbo", but the file name is "vems.mr" so I'd replace "engine.mr" to "vems.mr". So now your engines.mr file should look similar to mine
+In a new line add `public import "engine.mr"` but change 'engine' to the file name of your engine, so for example the engine I'm importing, the "Audi 2.2 liter inline 5 turbo", but the file name is "vems.mr" so I'd replace "engine.mr" to "vems.mr". So now your engines.mr file should look similar to mine
 ![image](https://user-images.githubusercontent.com/76754631/184160517-af84cb61-dd43-478d-acc4-dce496f43d10.png)
 
 ### Step 4: Almost done! Just one more step to-go.
