@@ -1,9 +1,8 @@
  > If you prefer video tutorials than [watch this video](https://www.youtube.com/watch?v=nwRRw7EDgC0) (I recommend this to people with next to no knowledge of Github or computers)
 
 ## Step one: Set-up
+If you want the latest release [click here](https://github.com/ange-yaghi/engine-sim/releases)
 * Download [engine-sim 0.1.3a (up-to-date with tutorial)](https://github.com/ange-yaghi/engine-sim/releases/latest/download/build_1_3a.zip)
-
-If you want the latest release [click here](https://github.com/ange-yaghi/engine-sim/releases), 
 
 * Join the [discord server](https://discord.gg/WWyurwPrep).
 
