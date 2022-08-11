@@ -2,13 +2,13 @@
 
 ## Step one: Set-up
 If you want the latest release [click here](https://github.com/ange-yaghi/engine-sim/releases)
-* Download [engine-sim 0.1.3a (up-to-date with tutorial)](https://github.com/ange-yaghi/engine-sim/releases/latest/download/build_1_3a.zip)
+* Download [engine-sim 0.1.3a (up-to-date)](https://github.com/ange-yaghi/engine-sim/releases/latest/download/build_1_3a.zip)
 
 * Join the [discord server](https://discord.gg/WWyurwPrep).
 
 > Optional: [Visual Studio Code (Mainly for devs)](https://code.visualstudio.com/download) 
 
-> warning: using newer engine-sim releases / versions may result in this tutorial / wiki page _being outdated_
+> warning: using newer engine-sim releases may result in this wiki page _being outdated_
 
 # Step 1.1: Get the software ready
 Un-zip the "build_1_3a.zip" file to a known location on your computer like the downloads folder or your desktop.
