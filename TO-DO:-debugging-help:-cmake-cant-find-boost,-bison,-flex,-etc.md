@@ -1,4 +1,4 @@
-# TO-DO
+# TO-DO: making website to download files from, see https://github.com/BoogieHasFun/github-boogiehasfun/tree/master for progress
 
 Hello, welcome!
 
